@@ -1,0 +1,4 @@
+streamlit
+anthropic
+openai
+# shodan  # décommente cette ligne seulement si tu utilises l'option Shodan
